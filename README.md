@@ -1,12 +1,6 @@
 # Welcome to pyospackage_hli76
 
-|        |        |
-|--------|--------|
-| Package | [![Latest PyPI Version](https://img.shields.io/pypi/v/pyospackage_hli76.svg)](https://pypi.org/project/pyospackage_hli76/) [![Supported Python Versions](https://img.shields.io/pypi/pyversions/pyospackage_hli76.svg)](https://pypi.org/project/pyospackage_hli76/)  |
-| Meta   | [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md) |
-
-*TODO: the above badges that indicate python version and package version will only work if your package is on PyPI.
-If you don't plan to publish to PyPI, you can remove them.*
+The package is published on TestPyPi: [https://test.pypi.org/project/pyospackage_hli76/0.1.0/](https://test.pypi.org/project/pyospackage_hli76/0.1.0/)
 
 pyospackage_hli76 is a project that (describe what it does here).
 
