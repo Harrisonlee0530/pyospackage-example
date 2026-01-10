@@ -23,5 +23,5 @@ To use pyospackage_hli76 in your code:
 
 ## Copyright
 
-- Copyright © 2026 Harrison Li, You.
+- Copyright © 2026 Harrison Li.
 - Free software distributed under the [MIT License](./LICENSE).
